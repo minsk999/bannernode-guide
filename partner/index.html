@@ -464,7 +464,7 @@ html.pwl #pwl{display:flex;position:fixed;inset:0;overflow-y:auto;overscroll-beh
 
     </div>
 
-    <span class="ver">v1.0.204</span>
+    <span class="ver">v1.0.205</span>
 
     <span class="spacer"></span><button type="button" id="pwl-out" aria-label="로그아웃" data-tip="로그아웃"><svg viewBox="0 0 24 24"><path d="M6.6 3H12v2.9H7.9v12.2H12V21H6.6A1.6 1.6 0 0 1 5 19.4V4.6A1.6 1.6 0 0 1 6.6 3z"/><path d="M11.4 10.5h5.5V7.5L21.9 12l-5 4.5v-3h-5.5z"/></svg></button>
 
@@ -502,6 +502,7 @@ html.pwl #pwl{display:flex;position:fixed;inset:0;overflow-y:auto;overscroll-beh
 
       <a href="#faq">자주 묻는 질문</a>
 
+      <a href="#changelog">변경 내역</a>
 
     </nav>
 
@@ -633,7 +634,7 @@ html.pwl #pwl{display:flex;position:fixed;inset:0;overflow-y:auto;overscroll-beh
 
           <div class="dl-head">
 
-            <div><h3 style="margin:0">다운로드<span class="dl-ver">v1.0.204</span></h3><p class="dl-sub">무설치 — 압축만 풀면 바로 실행돼요. <span id="dlSubOs">Windows는 <code>BannerNode.exe</code> 더블클릭</span>.</p></div>
+            <div><h3 style="margin:0">다운로드<span class="dl-ver">v1.0.205</span></h3><p class="dl-sub">무설치 — 압축만 풀면 바로 실행돼요. <span id="dlSubOs">Windows는 <code>BannerNode.exe</code> 더블클릭</span>.</p></div>
 
             <div class="dl-detect" id="dlDetect" role="status">접속 기기 확인 중…</div>
 
@@ -641,7 +642,7 @@ html.pwl #pwl{display:flex;position:fixed;inset:0;overflow-y:auto;overscroll-beh
 
           <div class="dl-btns" id="dlBtns">
 
-            <a class="dl-btn" id="dlWin" href="https://github.com/minsk999/bannernode-guide/releases/download/v1.0.204/BannerNode-Windows.zip"><svg viewBox="0 0 24 24"><path d="M3 5.3l7.7-1.1v7.3H3zM12.2 4l8.8-1.3v8.8h-8.8zM3 13h7.7v7.3L3 19.2zM12.2 13H21v8.8L12.2 20.5z"/></svg>Windows용 다운로드<small>.zip</small></a>
+            <a class="dl-btn" id="dlWin" href="https://github.com/minsk999/bannernode-guide/releases/download/v1.0.205/BannerNode-Windows.zip"><svg viewBox="0 0 24 24"><path d="M3 5.3l7.7-1.1v7.3H3zM12.2 4l8.8-1.3v8.8h-8.8zM3 13h7.7v7.3L3 19.2zM12.2 13H21v8.8L12.2 20.5z"/></svg>Windows용 다운로드<small>.zip</small></a>
 
             <a class="dl-btn soon" id="dlMacArm" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M16.36 12.76c0-2.28 1.86-3.38 1.95-3.43-1.06-1.55-2.72-1.77-3.31-1.79-1.4-.15-2.75.83-3.46.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.28-1.6 2.78-.41 6.89 1.15 9.15.76 1.11 1.67 2.35 2.86 2.3 1.15-.05 1.58-.74 2.97-.74s1.78.74 3 .72c1.24-.02 2.02-1.12 2.78-2.24.87-1.28 1.23-2.52 1.25-2.59-.03-.01-2.4-.92-2.44-3.7zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.77-.96 2.81 1.02.08 2.05-.52 2.69-1.28z"/></svg>macOS · Apple 실리콘<small>준비 중</small></a>
 
@@ -1185,6 +1186,45 @@ html.pwl #pwl{display:flex;position:fixed;inset:0;overflow-y:auto;overscroll-beh
 
 
 
+      <section id="changelog">
+
+        <div class="sec-head"><span class="sec-num">11</span><h2>변경 내역</h2></div>
+
+        <p class="lead">최근 업데이트 요약이에요.</p>
+
+        <div class="changelog">
+
+          <details class="cl-entry current" open>
+
+            <summary class="cl-head"><span class="cl-ver">v1.0.205</span><span class="cl-badge">최신</span><span class="cl-date">2026-12-18</span><span class="cl-chev"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+
+            <div class="cl-body"><div class="cl-body-inner"><ul>
+
+              <li><b>배너 속 영상 크기·위치를 자유롭게</b> — 영상을 영상 자리보다 작게 넣으면 남는 곳을 흐리게 채워요. 크기 자석·회전 화살표·오른쪽 패널로 맞추고, 크기 %를 눌러 숫자로 넣을 수도 있어요. 「함께 맞추기」로 같은 배너를 쓰는 카드에 한 번에 적용돼요.</li>
+
+              <li><b>컷편집 여러 구간</b> — 한 영상에서 여러 구간을 골라 이어 붙여요. A/D 로 1프레임, W/S 로 구간 시작·끝을 잡아요.</li>
+
+              <li><b>크기 고르기 · 꽉 채우기</b> — 크기 칩으로 고르고, 넘치는 쪽을 잘라 화면을 채우는 「꽉 채우기」를 더했어요. 크기는 1440*1800 처럼 * 로도 넣을 수 있어요.</li>
+
+              <li><b>파일명 편집</b> — 페이지 [−][+] · retuch +1 · 캠페인·작업내용 +1 · 해상도 칩 · [오늘로] · 찾아 바꾸기 · 차례로 편집을 넣었어요. 파일명에 쓸 수 없는 기호는 빼고 알려 줘요.</li>
+
+              <li><b>렌더 [중지]</b> — 도는 렌더를 멈출 수 있고, 렌더 중에 새로고침하면 먼저 물어봐요.</li>
+
+              <li><b>렌더 결과가 잘리던 것 수리</b> — 원본 소리가 영상보다 짧거나 길이 정보가 없는 녹화 영상이면 영상 뒤가 잘리던 것, 볼륨 0 이 100% 로 바뀌던 것을 고쳤어요.</li>
+
+              <li><b>연결선 끊기</b> — 선 위에 마우스를 올리면 가운데 X 가 나오고, 누르면 그 연결만 끊어요.</li>
+
+              <li><b>한글 입력 · 화면 정리</b> — 한글을 조합하는 동안 줄이 흔들리던 것, 창이 제목 줄 밑으로 잘리던 것, 세로 배너를 크게 볼 때 [초기화]가 가려지던 것을 고쳤어요. 스크롤바 모양도 하나로 맞췄어요.</li>
+
+              <li><small>이 판에서 저장한 프로젝트를 옛 판(v1.0.200)에서 열면 여러 구간·함께 맞추기 설정이 빠져요. 함께 작업하는 분들도 업데이트해 주세요.</small></li>
+
+            </ul></div></div>
+
+          </details>
+
+        </div>
+
+      </section>
 
     </main>
 
@@ -1194,7 +1234,7 @@ html.pwl #pwl{display:flex;position:fixed;inset:0;overflow-y:auto;overscroll-beh
 
 
 
-<footer>BannerNode v1.0.204 · ADEF</footer>
+<footer>BannerNode v1.0.205 · ADEF</footer>
 
 
 
@@ -1203,7 +1243,7 @@ html.pwl #pwl{display:flex;position:fixed;inset:0;overflow-y:auto;overscroll-beh
   (function(){
     const MAC_READY = true;
     const BASE = 'https://github.com/minsk999/bannernode-guide/releases/latest/download/';
-    const MAC_TAG = 'v1.0.204';
+    const MAC_TAG = 'v1.0.205';
     const MAC_BASE = 'https://github.com/minsk999/bannernode-guide/releases/download/' + MAC_TAG + '/';
     const MAC_URL_ARM = MAC_BASE + 'BannerNode-macOS-arm64.zip';
     const MAC_URL_X64 = MAC_BASE + 'BannerNode-macOS-x86_64.zip';
